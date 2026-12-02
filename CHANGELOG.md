@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0.23-beta
+
+### Changes
+- The plugin target is the formal MCreator 2026.3 build 2026.3.48716, with `202600348716` added to the supported version list.
+- The plugin loader, Procedure/Variable APIs and supported 26.3 generator procedure templates were compared against the formal source; no template change was required.
+
+### Known Limitations
+- Real-machine validation in the formal MCreator 2026.3 build is still pending.
+
 ## 1.2.0.22-beta
 
 ### New Content

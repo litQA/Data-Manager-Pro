@@ -1,10 +1,10 @@
 # File Manager Pro
 
-File Manager Pro adds file, JSON, ZIP, URL, collection and custom-loot procedures to MCreator 2026.3 EAP.
+File Manager Pro adds file, JSON, ZIP, URL, collection and custom-loot procedures to MCreator 2026.3.
 
 ## Requirements
 
-- MCreator 2026.3 EAP with resource plugin support
+- MCreator 2026.3 (formal build 2026.3.48716) with resource plugin support
 - Java 21 to build the plugin; Forge 1.12.2 generated projects use Java 8
 - Gradle 9.9.1 when building the plugin from source
 

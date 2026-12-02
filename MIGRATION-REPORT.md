@@ -2,7 +2,7 @@
 
 ## Scope
 
-This report covers the MCreator 2026.3 EAP port of File Manager Pro, including the added Forge 1.12.2 target. The plugin keeps the 2026.1 feature set:
+This report covers the MCreator 2026.3 formal port of File Manager Pro, including the added Forge 1.12.2 target. The plugin keeps the 2026.1 feature set:
 
 - custom loot table conditions read from server data packs;
 - file, text, JSON, ZIP and URL procedures with typed file and JSON sockets;
@@ -105,8 +105,10 @@ The custom server trigger uses `ServerStartedEvent` on Forge and NeoForge. Fabri
 
 The resource tree is checked with `caches/validate_2026.3.py`: 93 procedure JSON files, 18 generator directories, 7 variables, 3 mappings and one trigger per generator. The Forge 1.12.2 checks also require both proxy overrides, `getModList()`/`getSource()` source scanning and `fmproReadDatapackFolder`.
 
+The formal 2026.3.48716 source was compared with the EAP source. The plugin loader, plugin metadata, procedure and variable classes are unchanged; the generator API differs only by duplicate-fragment filtering in `FragmentsUtils`. FreeMarker 2.3.35 and the common Forge 26.3, NeoForge 26.3 and Fabric 1.21.1 procedure templates also match, so no generator template change was required.
+
 All 1,656 procedure and utility templates render with FreeMarker 2.3.35.
 
 Fabric helper/loot stubs compile for 1.20.1, 1.21.1, 1.21.8, 1.21.11, 26.1.2, 26.2 and 26.3. The 26.3 pass uses the 26.2 merged API jar and the 26.3 generator templates. The Forge 1.12.2 helper, loot and trigger stubs compile with Java 8 against the recompiled 1.12.2 Minecraft jar and the Forge 1.12.2 userdev jar. The rendered Forge 1.12.2 client and server proxy classes compile on the same classpath and invoke the generated server-start procedure.
 
-`gradlew.bat pluginZip` produces `build/distributions/file-manager-pro-2026.3.zip`. Real-machine validation in MCreator 2026.3 EAP is required before release use.
+`gradlew.bat pluginZip` produces `build/distributions/file-manager-pro-2026.3.zip`. Real-machine validation in the formal MCreator 2026.3 build is required before release use.

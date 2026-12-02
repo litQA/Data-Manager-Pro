@@ -1,6 +1,7 @@
 {
   "id": "file-manager-pro",
   "supportedversions": [
+    202600348716,
     202600344621,
     2026003
   ],
@@ -10,6 +11,6 @@
     "description": "Datapack loot conditions, files, JSON, ZIP, URL, lists and maps for procedures",
     "author": "LitQA",
     "credits": "Thanks to Moegirl Deepseek for assistance",
-    "version": "1.2.0.22-beta"
+    "version": "1.2.0.23-beta"
   }
 }
